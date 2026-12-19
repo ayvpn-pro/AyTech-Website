@@ -1,0 +1,10 @@
+{
+  "name": "aytech-website",
+  "version": "1.0.0",
+  "description": "AyTech Website and Telegram Bot",
+  "main": "api/webhook.js",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "googleapis": "^122.0.0"
+  }
+}
